@@ -1,40 +1,13 @@
 ---
-let book = `${import.meta.env.BASE_URL}/book.svg`
+import book from "@/assets/book.svg"
+import Layout from "@/layouts/Layout.astro"
+
+import "@/styles/index.css"
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href={book} type="image/svg+xml" />
-    <title>Kindle Startpage</title>
-  </head>
-  <body>
-    <main>
-      <img src={book} alt="" width="144" height="96" />
-      <h1>Kindle Startpage</h1>
-    </main>
-  </body>
-</html>
-
-<style>
-  body {
-    margin: 0;
-    background: white;
-    color: black;
-  }
-
-  main {
-    padding: 30vh 1rem 0;
-    text-align: center;
-  }
-
-  h1 {
-    margin: 0.5em 0 0;
-    font:
-      normal 2.5rem Georgia,
-      serif;
-    letter-spacing: -0.04em;
-  }
-</style>
+<Layout>
+  <main>
+    <img src={book.src} alt="" width={book.width} height={book.height} />
+    <h1>Kindle Startpage</h1>
+  </main>
+</Layout>
