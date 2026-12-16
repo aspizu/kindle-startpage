@@ -1,39 +1,65 @@
 ---
-let sites = [
-  {title: "Lobsters", url: "https://lobste.rs/", icon: lobsters},
-  {title: "Hacker News", url: "https://news.ycombinator.com/", icon: hackerNews},
-  {title: "aspizu's wiki", url: "https://wiki.aspiz.uk/", icon: wiki},
+let sections = [
+  {
+    protocol: "HTTP",
+    label: "Search DuckDuckGo",
+    action: "https://duckduckgo.com/",
+    logo: duckDuckGo,
+    sites: [
+      {title: "Lobsters", url: "https://lobste.rs/", icon: lobsters},
+      {title: "Hacker News", url: "https://news.ycombinator.com/", icon: hackerNews},
+    ],
+  },
+  {
+    protocol: "Gemini",
+    label: "Search Gemini with Kennedy",
+    action: "https://portal.mozz.us/gemini/kennedy.gemi.dev/search",
+    logo: kennedy,
+    sites: [
+      {
+        title: "Station",
+        url: "https://portal.mozz.us/gemini/station.martinrue.com/",
+        icon: station,
+      },
+      {
+        title: "BBS",
+        url: "https://portal.mozz.us/gemini/bbs.geminispace.org/",
+        icon: bbs,
+      },
+    ],
+  },
 ]
 
+import bbs from "@/assets/bbs.svg"
 import duckDuckGo from "@/assets/duckduckgo.svg"
 import hackerNews from "@/assets/hacker-news.svg"
+import kennedy from "@/assets/kennedy.svg"
 import lobsters from "@/assets/lobsters.svg"
-import wiki from "@/assets/wiki.svg"
+import search from "@/assets/search.svg"
+import station from "@/assets/station.svg"
 import Layout from "@/layouts/Layout.astro"
 
 import "@/styles/index.css"
 ---
 
 <Layout>
-  <form role="search" action="https://duckduckgo.com/" method="get">
-    <img src={duckDuckGo.src} alt="" width="36" height="36" />
-    <input
-      type="search"
-      name="q"
-      aria-label="Search DuckDuckGo"
-      placeholder="Search DuckDuckGo"
-      required
-    />
-    <button type="submit" aria-label="Search">
-      ⌕
-    </button>
-  </form>
-  <nav>
-    {sites.map(({title, url, icon}) => (
-      <a href={url}>
-        <img src={icon.src} alt="" width="96" height="96" />
-        {title}
-      </a>
-    ))}
-  </nav>
+  {sections.map(({protocol, label, action, logo, sites}) => (
+    <section aria-label={protocol}>
+      <form role="search" aria-label={protocol} action={action} method="get">
+        <img src={logo.src} alt="" width="36" height="36" />
+        <input type="search" name="q" aria-label={label} placeholder={label} required />
+        <button type="submit" aria-label="Search">
+          <img src={search.src} alt="" width="20" height="20" />
+        </button>
+      </form>
+      <nav aria-label={protocol}>
+        {sites.map(({title, url, icon}) => (
+          <a href={url}>
+            <img src={icon.src} alt="" width="96" height="96" />
+            {title}
+          </a>
+        ))}
+      </nav>
+    </section>
+  ))}
 </Layout>

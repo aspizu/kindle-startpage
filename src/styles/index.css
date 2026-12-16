@@ -4,6 +4,12 @@ body {
   font: 14px/20px sans-serif;
 }
 
+section + section {
+  margin-top: 8px;
+  border-top: 1px solid #999;
+  padding-top: 8px;
+}
+
 form {
   display: flex;
   align-items: center;
@@ -12,7 +18,7 @@ form {
   padding: 4px;
 }
 
-form img {
+form > img {
   margin-right: 8px;
 }
 
@@ -34,10 +40,12 @@ button {
   width: 44px;
   padding: 0px;
   background: #333;
-  color: white;
-  font-size: 28px;
-  line-height: 36px;
   cursor: pointer;
+}
+
+button img {
+  display: block;
+  margin: auto;
 }
 
 nav {
