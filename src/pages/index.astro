@@ -1,13 +1,18 @@
 ---
-import book from "@/assets/book.svg"
+import hackerNews from "@/assets/hacker-news.svg"
+import lobsters from "@/assets/lobsters.svg"
 import Layout from "@/layouts/Layout.astro"
 
 import "@/styles/index.css"
 ---
 
 <Layout>
-  <main>
-    <img src={book.src} alt="" width={book.width} height={book.height} />
-    <h1>Kindle Startpage</h1>
-  </main>
+  <nav>
+    <a href="https://lobste.rs/">
+      <img src={lobsters.src} alt="Lobsters" width="96" height="96" />
+    </a>
+    <a href="https://news.ycombinator.com/">
+      <img src={hackerNews.src} alt="Hacker News" width="96" height="96" />
+    </a>
+  </nav>
 </Layout>
