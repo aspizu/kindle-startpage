@@ -1,9 +1,7 @@
 body {
   margin: 4px;
   background: white;
-  font:
-    14px/20px Georgia,
-    serif;
+  font: 14px/20px sans-serif;
 }
 
 form {
