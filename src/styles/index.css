@@ -6,6 +6,41 @@ body {
     serif;
 }
 
+form {
+  display: flex;
+  align-items: center;
+  max-width: 408px;
+  margin: 0px auto;
+  padding: 4px;
+}
+
+form img {
+  margin-right: 8px;
+}
+
+input,
+button {
+  height: 38px;
+  border: 1px solid #333;
+  border-radius: 0px;
+}
+
+input {
+  flex-grow: 1;
+  min-width: 0px;
+  padding: 0px 10px;
+  font: inherit;
+}
+
+button {
+  width: 44px;
+  padding: 0px;
+  background: #333;
+  color: white;
+  font: 28px/36px sans-serif;
+  cursor: pointer;
+}
+
 nav {
   display: flex;
   flex-wrap: wrap;
