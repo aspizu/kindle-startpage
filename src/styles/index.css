@@ -1,19 +1,28 @@
 body {
-  margin: 0.5rem;
+  margin: 1rem;
   background: white;
+  font:
+    1rem/1.25 Georgia,
+    serif;
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 6rem));
+  gap: 1rem min(1rem, 3vw);
 }
 
 nav a {
-  margin: 0.5rem;
+  color: black;
+  text-align: center;
+  text-decoration: none;
 }
 
 nav img {
   display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
 }
 
 nav a:focus,

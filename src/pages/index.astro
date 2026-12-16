@@ -1,6 +1,13 @@
 ---
+let sites = [
+  {title: "Lobsters", url: "https://lobste.rs/", icon: lobsters},
+  {title: "Hacker News", url: "https://news.ycombinator.com/", icon: hackerNews},
+  {title: "aspizu's wiki", url: "https://wiki.aspiz.uk/", icon: wiki},
+]
+
 import hackerNews from "@/assets/hacker-news.svg"
 import lobsters from "@/assets/lobsters.svg"
+import wiki from "@/assets/wiki.svg"
 import Layout from "@/layouts/Layout.astro"
 
 import "@/styles/index.css"
@@ -8,11 +15,11 @@ import "@/styles/index.css"
 
 <Layout>
   <nav>
-    <a href="https://lobste.rs/">
-      <img src={lobsters.src} alt="Lobsters" width="96" height="96" />
-    </a>
-    <a href="https://news.ycombinator.com/">
-      <img src={hackerNews.src} alt="Hacker News" width="96" height="96" />
-    </a>
+    {sites.map(({title, url, icon}) => (
+      <a href={url}>
+        <img src={icon.src} alt="" width="96" height="96" />
+        {title}
+      </a>
+    ))}
   </nav>
 </Layout>
