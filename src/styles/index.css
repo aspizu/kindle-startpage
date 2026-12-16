@@ -21,13 +21,13 @@ button {
   height: 38px;
   border: 1px solid #333;
   border-radius: 0px;
+  font: inherit;
 }
 
 input {
   flex-grow: 1;
   min-width: 0px;
   padding: 0px 10px;
-  font: inherit;
 }
 
 button {
@@ -35,7 +35,8 @@ button {
   padding: 0px;
   background: #333;
   color: white;
-  font: 28px/36px sans-serif;
+  font-size: 28px;
+  line-height: 36px;
   cursor: pointer;
 }
 
