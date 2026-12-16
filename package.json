@@ -1,0 +1,35 @@
+{
+  "name": "kindle-startpage",
+  "private": true,
+  "type": "module",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": ">=12.0.0",
+      "onFail": "warn"
+    }
+  },
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "typecheck": "ASTRO_TELEMETRY_DISABLED=1 astro check",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "astro": "^7.5.1"
+  },
+  "devDependencies": {
+    "@aspizu/factory": "github:aspizu/factory#5264cfce460f65d474fd83222ec11f461ed839fc",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/compiler-rs": "^0.5.3",
+    "@types/node": "^26.6.12",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^6.0.3"
+  }
+}
