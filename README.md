@@ -1,14 +1,14 @@
 # Kindle Startpage
 
-[Kindle Startpage](https://aspizu.github.io/kindle-startpage/) is a static Astro site.
+[Kindle Startpage](https://aspizu.github.io/kindle-startpage/) is my personal internet startpage for Kindle.
 
-## Local development
+## Install the launcher
 
-With Node.js 26 and pnpm 12 installed, run `pnpm install` and `pnpm dev`.
-Open [the local site](http://localhost:4321/kindle-startpage/) and edit
-[`src/pages/index.astro`](src/pages/index.astro).
+The launcher requires a jailbroken Kindle with [scriptlet support](https://kindlemodding.org/kindle-dev/scriptlets.html),
+which the [Universal Hotfix](https://github.com/KindleModding/Hotfix) provides.
 
-## Deployment
-
-GitHub Actions checks each pull request. Pushes to `main` deploy the contents of
-`dist/` to GitHub Pages after the checks pass.
+1. On your computer, download [`KindleStartpage.sh`](https://raw.githubusercontent.com/aspizu/kindle-startpage/main/KindleStartpage.sh).
+   Keep the `.sh` extension.
+2. Connect your Kindle over USB and copy the file into its `documents` folder.
+3. Eject the Kindle and connect it to Wi-Fi.
+4. Open **Library** and tap **Kindle Startpage** to open the site in the built-in browser.
