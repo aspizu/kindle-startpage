@@ -4,12 +4,6 @@ body {
   font: 14px/20px sans-serif;
 }
 
-section + section {
-  margin-top: 8px;
-  border-top: 1px solid #999;
-  padding-top: 8px;
-}
-
 form {
   display: flex;
   align-items: center;
@@ -51,7 +45,9 @@ button img {
 nav {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   max-width: 416px;
+  margin: 0px auto;
 }
 
 nav a {
